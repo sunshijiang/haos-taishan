@@ -10,4 +10,4 @@
 # after a successful local build, then verify with:
 #   scripts/check-upstream.sh
 #
-7093f8afc25d5d110729c8e297c357087c063fb3 2026-10-30 upstream-dev
+acd36e059b8eada894ef103574da48696ed6a32d 2026-12-26 upstream-dev
